@@ -10,3 +10,9 @@ Aprender Git, GitHub e Markdown na prática.
 
 ## Autor
 Matheus
+
+
+
+## 🤝 Contribuição
+Este projeto recebeu contribuições realizadas por colaboradores,
+utilizando branches e Pull Requests para manter a organização do código.
