@@ -1,15 +1,30 @@
-# Desafio GitHub e Markdown
+# 🚀 Desafio GitHub e Markdown
 
-## Objetivo
-Aprender Git, GitHub e Markdown na prática.
+## 🎯 Objetivo
+Este desafio tem como objetivo praticar, de forma **simples e prática**, o uso do **Git**, **GitHub** e **Markdown**, simulando um fluxo real de colaboração em projetos.
 
-## Tecnologias
-- Git
-- GitHub
-- Markdown
+A proposta é compreender o ciclo completo:
+- Clonar um repositório
+- Criar uma branch
+- Realizar alterações
+- Fazer commit
+- Enviar para o GitHub
+- Abrir um Pull Request
 
-## Autor
-Matheus
+---
+
+## 🛠️ Tecnologias Utilizadas
+- **Git** – Controle de versionamento
+- **GitHub** – Hospedagem do repositório e colaboração
+- **Markdown** – Formatação e organização da documentação
+
+
+---
+
+## 👤 Autor
+**Matheus**  
+Estudante e entusiasta de tecnologia, aprendendo Git e GitHub na prática 🚀
+
 
 
 
